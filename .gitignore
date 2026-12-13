@@ -1,0 +1,14 @@
+# Public showcase only. Never commit the private studio files here.
+AGENT.md
+INSTRUCTIONS.md
+KNOWLEDGE.md
+IDEAS.md
+CLAUDE.md
+.claude/
+docs/
+output/
+style-library/
+raw/
+references/
+music-sfx/
+*.wav
